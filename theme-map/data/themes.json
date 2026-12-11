@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:59:05+09:00",
+  "updatedAt": "2026-12-12T05:27:40+09:00",
   "markets": {
     "KR": {
       "marketStatus": "CLOSE",
@@ -731,620 +731,620 @@
         {
           "id": "us-ai",
           "name": "AI·빅테크",
-          "change": 0.35,
-          "mktCap": 20093730138059604,
+          "change": 0.37,
+          "mktCap": 20097167854414950,
           "stage": "상승",
           "stocks": [
             {
               "code": "AAPL",
               "name": "애플",
-              "price": 340.5,
-              "change": -0.93,
-              "changeRate": -0.27,
-              "mktCap": 6561323769546000,
-              "mktCapUsd": 4948207971000
+              "price": 339.66,
+              "change": -1.77,
+              "changeRate": -0.52,
+              "mktCap": 6545137243947120,
+              "mktCapUsd": 4936000938120
             },
             {
               "code": "MSFT",
               "name": "마이크로소프트",
-              "price": 440.29,
-              "change": -1.32,
-              "changeRate": -0.3,
-              "mktCap": 4335545382601602,
-              "mktCapUsd": 3269642068327
+              "price": 441.14,
+              "change": -0.47,
+              "changeRate": -0.11,
+              "mktCap": 4343915446482222,
+              "mktCapUsd": 3275954333697
             },
             {
               "code": "AMZN",
               "name": "아마존닷컴",
-              "price": 251.91,
-              "change": 2.02,
-              "changeRate": 0.81,
-              "mktCap": 3611869660194198,
-              "mktCapUsd": 2723883604973
+              "price": 252.19,
+              "change": 2.3,
+              "changeRate": 0.92,
+              "mktCap": 3615956053291140,
+              "mktCapUsd": 2726965349390
             },
             {
               "code": "GOOGL",
               "name": "알파벳 Class A",
-              "price": 267.48,
-              "change": -4.5,
-              "changeRate": -1.66,
-              "mktCap": 2381625924795000,
-              "mktCapUsd": 1796097982500
+              "price": 268.31,
+              "change": -3.67,
+              "changeRate": -1.35,
+              "mktCap": 2389056387900000,
+              "mktCapUsd": 1801701650000
             },
             {
               "code": "META",
               "name": "메타",
-              "price": 682.19,
-              "change": 32.85,
-              "changeRate": 5.06,
-              "mktCap": 2348485506611556,
-              "mktCapUsd": 1771105208606
+              "price": 681.71,
+              "change": 32.37,
+              "changeRate": 4.99,
+              "mktCap": 2346850274796534,
+              "mktCapUsd": 1769872002109
             },
             {
               "code": "PLTR",
               "name": "팔란티어 테크놀로지스",
-              "price": 179.87,
-              "change": -1.0,
-              "changeRate": -0.55,
-              "mktCap": 574683507919248,
-              "mktCapUsd": 433396310648
+              "price": 179.93,
+              "change": -0.95,
+              "changeRate": -0.52,
+              "mktCap": 574859232569934,
+              "mktCapUsd": 433528833009
             },
             {
               "code": "CRM",
               "name": "세일즈포스",
-              "price": 164.59,
-              "change": -4.83,
-              "changeRate": -2.85,
-              "mktCap": 173724086640000,
-              "mktCapUsd": 131013640000
+              "price": 165.12,
+              "change": -4.3,
+              "changeRate": -2.54,
+              "mktCap": 174286138260000,
+              "mktCapUsd": 131437510000
             },
             {
               "code": "ADBE",
               "name": "어도비",
-              "price": 206.31,
-              "change": 2.3,
-              "changeRate": 1.12,
-              "mktCap": 106472299752000,
-              "mktCapUsd": 80295852000
+              "price": 207.54,
+              "change": 3.53,
+              "changeRate": 1.73,
+              "mktCap": 107107077168000,
+              "mktCapUsd": 80774568000
             }
           ],
-          "mktCapUsd": 15153642638054
+          "mktCapUsd": 15156235184325
         },
         {
           "id": "us-semiconductor",
           "name": "반도체",
-          "change": 3.87,
-          "mktCap": 12047739845939538,
+          "change": 3.46,
+          "mktCap": 11999848952251602,
           "stage": "과열",
           "stocks": [
             {
               "code": "NVDA",
               "name": "엔비디아",
-              "price": 128.35,
-              "change": 2.78,
-              "changeRate": 2.21,
-              "mktCap": 4084610400000000,
-              "mktCapUsd": 3080400000000
+              "price": 127.73,
+              "change": 2.16,
+              "changeRate": 1.72,
+              "mktCap": 4064720400000000,
+              "mktCapUsd": 3065400000000
             },
             {
               "code": "TSM",
               "name": "TSMC ADR",
-              "price": 330.43,
-              "change": 6.17,
-              "changeRate": 1.9,
-              "mktCap": 2272419689569692,
-              "mktCapUsd": 1713740339042
+              "price": 330.17,
+              "change": 5.91,
+              "changeRate": 1.82,
+              "mktCap": 2270665987456854,
+              "mktCapUsd": 1712417788429
             },
             {
               "code": "AVGO",
               "name": "브로드컴",
-              "price": 348.88,
-              "change": 26.22,
-              "changeRate": 8.13,
-              "mktCap": 2208352207161126,
-              "mktCapUsd": 1665423987301
+              "price": 346.6,
+              "change": 23.94,
+              "changeRate": 7.42,
+              "mktCap": 2193920187463134,
+              "mktCapUsd": 1654540111209
             },
             {
               "code": "MU",
               "name": "마이크론 테크놀로지",
-              "price": 755.29,
-              "change": 45.52,
-              "changeRate": 6.41,
-              "mktCap": 1282865846659644,
-              "mktCapUsd": 967470472594
+              "price": 752.96,
+              "change": 43.19,
+              "changeRate": 6.09,
+              "mktCap": 1278924943110126,
+              "mktCapUsd": 964498448801
             },
             {
               "code": "AMD",
               "name": "AMD(어드밴스드 마이크로 디바이시스)",
-              "price": 416.29,
-              "change": 8.84,
-              "changeRate": 2.17,
-              "mktCap": 905329048199394,
-              "mktCapUsd": 682751921719
+              "price": 415.17,
+              "change": 7.72,
+              "changeRate": 1.89,
+              "mktCap": 902893321821348,
+              "mktCapUsd": 680915023998
             },
             {
               "code": "ASML",
               "name": "ASML 홀딩 ADR",
-              "price": 1306.76,
-              "change": 59.75,
-              "changeRate": 4.79,
-              "mktCap": 667837762375290,
-              "mktCapUsd": 503648387915
+              "price": 1301.61,
+              "change": 54.6,
+              "changeRate": 4.38,
+              "mktCap": 665203228363752,
+              "mktCapUsd": 501661559852
             },
             {
               "code": "AMAT",
               "name": "어플라이드 머티어리얼즈",
-              "price": 309.27,
-              "change": 12.37,
-              "changeRate": 4.17,
-              "mktCap": 325447978467222,
-              "mktCapUsd": 245435881197
+              "price": 307.66,
+              "change": 10.76,
+              "changeRate": 3.62,
+              "mktCap": 323753759029038,
+              "mktCapUsd": 244158189313
             },
             {
               "code": "LRCX",
               "name": "램 리서치",
-              "price": 181.65,
-              "change": 3.78,
-              "changeRate": 2.12,
-              "mktCap": 300876913507170,
-              "mktCapUsd": 226905666295
+              "price": 180.98,
+              "change": 3.11,
+              "changeRate": 1.75,
+              "mktCap": 299767125007350,
+              "mktCapUsd": 226068721725
             }
           ],
-          "mktCapUsd": 9085776656063
+          "mktCapUsd": 9049659843327
         },
         {
           "id": "us-finance",
           "name": "금융",
-          "change": 0.0,
-          "mktCap": 4250645134580286,
-          "stage": "상승",
+          "change": -0.21,
+          "mktCap": 4242111514621032,
+          "stage": "하락",
           "stocks": [
             {
               "code": "JPM",
               "name": "제이피모간체이스",
-              "price": 303.09,
-              "change": -0.09,
-              "changeRate": -0.03,
-              "mktCap": 1067282397746058,
-              "mktCapUsd": 804888686083
+              "price": 302.88,
+              "change": -0.3,
+              "changeRate": -0.1,
+              "mktCap": 1066542916722036,
+              "mktCapUsd": 804331008086
             },
             {
               "code": "V",
               "name": "비자",
-              "price": 429.99,
-              "change": -0.52,
-              "changeRate": -0.12,
-              "mktCap": 1056456646083618,
-              "mktCapUsd": 796724469143
+              "price": 429.47,
+              "change": -1.04,
+              "changeRate": -0.24,
+              "mktCap": 1055176586935536,
+              "mktCapUsd": 795759115336
             },
             {
               "code": "MA",
               "name": "마스터카드",
-              "price": 661.3,
-              "change": -2.04,
-              "changeRate": -0.31,
-              "mktCap": 763920336831756,
-              "mktCapUsd": 576108851306
+              "price": 660.43,
+              "change": -2.92,
+              "changeRate": -0.44,
+              "mktCap": 762909439226688,
+              "mktCapUsd": 575346485088
             },
             {
               "code": "BAC",
               "name": "뱅크오브아메리카",
-              "price": 45.56,
-              "change": 0.24,
-              "changeRate": 0.53,
-              "mktCap": 416840991232770,
-              "mktCapUsd": 314359721895
+              "price": 45.41,
+              "change": 0.09,
+              "changeRate": 0.2,
+              "mktCap": 415485924049092,
+              "mktCapUsd": 313337800942
             },
             {
               "code": "MS",
               "name": "모간스탠리",
-              "price": 162.93,
-              "change": 0.56,
-              "changeRate": 0.34,
-              "mktCap": 337677730180830,
-              "mktCapUsd": 254658921705
+              "price": 162.22,
+              "change": -0.15,
+              "changeRate": -0.09,
+              "mktCap": 336216549884280,
+              "mktCapUsd": 253556975780
             },
             {
               "code": "GS",
               "name": "골드만삭스",
-              "price": 798.91,
-              "change": 8.27,
-              "changeRate": 1.05,
-              "mktCap": 305554519606830,
-              "mktCapUsd": 230433272705
+              "price": 795.58,
+              "change": 4.94,
+              "changeRate": 0.62,
+              "mktCap": 304280645905314,
+              "mktCapUsd": 229472583639
             },
             {
               "code": "WFC",
               "name": "웰스파고",
-              "price": 76.1,
-              "change": -0.71,
-              "changeRate": -0.92,
-              "mktCap": 302912512898424,
-              "mktCapUsd": 228440809124
+              "price": 75.75,
+              "change": -1.07,
+              "changeRate": -1.39,
+              "mktCap": 301499451898086,
+              "mktCapUsd": 227375152261
             }
           ],
-          "mktCapUsd": 3205614731961
+          "mktCapUsd": 3199179121132
         },
         {
           "id": "us-health",
           "name": "헬스케어·바이오",
-          "change": 0.29,
-          "mktCap": 3949061829346140,
+          "change": 0.05,
+          "mktCap": 3939676228821606,
           "stage": "상승",
           "stocks": [
             {
               "code": "LLY",
               "name": "일라이 릴리",
-              "price": 1374.26,
-              "change": 4.28,
-              "changeRate": 0.31,
-              "mktCap": 1714290281116452,
-              "mktCapUsd": 1292828266302
+              "price": 1371.61,
+              "change": 1.63,
+              "changeRate": 0.12,
+              "mktCap": 1710989087892552,
+              "mktCapUsd": 1290338678652
             },
             {
               "code": "JNJ",
               "name": "존슨앤드존슨",
-              "price": 260.09,
-              "change": 2.9,
-              "changeRate": 1.13,
-              "mktCap": 830231575713384,
-              "mktCapUsd": 626117327084
+              "price": 259.76,
+              "change": 2.57,
+              "changeRate": 1.0,
+              "mktCap": 829162224420270,
+              "mktCapUsd": 625310878145
             },
             {
               "code": "UNH",
               "name": "유나이티드헬스 그룹",
-              "price": 341.83,
-              "change": -4.19,
-              "changeRate": -1.21,
-              "mktCap": 406137104490468,
-              "mktCapUsd": 306287409118
+              "price": 341.08,
+              "change": -4.94,
+              "changeRate": -1.43,
+              "mktCap": 405246010004160,
+              "mktCapUsd": 305615392160
             },
             {
               "code": "AMGN",
               "name": "암젠",
-              "price": 474.38,
-              "change": 2.71,
-              "changeRate": 0.57,
-              "mktCap": 340244821579494,
-              "mktCapUsd": 256594888069
+              "price": 473.44,
+              "change": 1.77,
+              "changeRate": 0.38,
+              "mktCap": 339574194105276,
+              "mktCapUsd": 256089135826
             },
             {
               "code": "PFE",
               "name": "화이자",
-              "price": 27.92,
-              "change": -0.13,
-              "changeRate": -0.47,
-              "mktCap": 211011970909272,
-              "mktCapUsd": 159134216372
+              "price": 27.86,
+              "change": -0.2,
+              "changeRate": -0.7,
+              "mktCap": 210528258521958,
+              "mktCapUsd": 158769425733
             },
             {
               "code": "VRTX",
               "name": "버텍스 파마슈티컬",
-              "price": 524.01,
-              "change": -0.57,
-              "changeRate": -0.11,
-              "mktCap": 176167422709278,
-              "mktCapUsd": 132856276553
+              "price": 522.48,
+              "change": -2.11,
+              "changeRate": -0.4,
+              "mktCap": 175651369591698,
+              "mktCapUsd": 132467096223
             },
             {
               "code": "REGN",
               "name": "리제네론 파마슈티컬스",
-              "price": 1043.75,
-              "change": 8.15,
-              "changeRate": 0.79,
-              "mktCap": 143172457812462,
-              "mktCapUsd": 107973195937
+              "price": 1042.99,
+              "change": 7.39,
+              "changeRate": 0.71,
+              "mktCap": 143068879339308,
+              "mktCapUsd": 107895082458
             },
             {
               "code": "MRNA",
               "name": "모더나",
-              "price": 238.21,
-              "change": -0.49,
-              "changeRate": -0.21,
-              "mktCap": 127806195015330,
-              "mktCapUsd": 96384762455
+              "price": 233.83,
+              "change": -4.87,
+              "changeRate": -2.04,
+              "mktCap": 125456204946384,
+              "mktCapUsd": 94612522584
             }
           ],
-          "mktCapUsd": 2978176341890
+          "mktCapUsd": 2971098211781
         },
         {
           "id": "us-consumer",
           "name": "소비재·유통",
-          "change": 0.27,
-          "mktCap": 2887805647788516,
-          "stage": "상승",
+          "change": -0.03,
+          "mktCap": 2878776820408944,
+          "stage": "하락",
           "stocks": [
             {
               "code": "WMT",
               "name": "월마트",
-              "price": 125.04,
-              "change": 0.66,
-              "changeRate": 0.53,
-              "mktCap": 1312853881780896,
-              "mktCapUsd": 990085883696
+              "price": 124.77,
+              "change": 0.4,
+              "changeRate": 0.32,
+              "mktCap": 1310071410643398,
+              "mktCapUsd": 987987489173
             },
             {
               "code": "COST",
               "name": "코스트코 홀세일",
-              "price": 1061.53,
-              "change": -4.79,
-              "changeRate": -0.45,
-              "mktCap": 624689308152780,
-              "mktCapUsd": 471108075530
+              "price": 1056.59,
+              "change": -9.73,
+              "changeRate": -0.91,
+              "mktCap": 621782275178220,
+              "mktCapUsd": 468915742970
             },
             {
               "code": "HD",
               "name": "홈디포",
-              "price": 347.16,
-              "change": 2.01,
-              "changeRate": 0.58,
-              "mktCap": 459342168046788,
-              "mktCapUsd": 346411891438
+              "price": 345.83,
+              "change": 0.68,
+              "changeRate": 0.2,
+              "mktCap": 457586212922046,
+              "mktCapUsd": 345087641721
             },
             {
               "code": "MCD",
               "name": "맥도날드",
-              "price": 285.03,
-              "change": 1.71,
-              "changeRate": 0.6,
-              "mktCap": 266751188721732,
-              "mktCapUsd": 201169825582
+              "price": 284.45,
+              "change": 1.13,
+              "changeRate": 0.4,
+              "mktCap": 266208383791506,
+              "mktCapUsd": 200760470431
             },
             {
               "code": "SBUX",
               "name": "스타벅스",
-              "price": 103.53,
-              "change": -0.67,
-              "changeRate": -0.64,
-              "mktCap": 156506258415000,
-              "mktCapUsd": 118028852500
+              "price": 102.98,
+              "change": -1.21,
+              "changeRate": -1.16,
+              "mktCap": 155682342348000,
+              "mktCapUsd": 117407498000
             },
             {
               "code": "NKE",
               "name": "나이키",
-              "price": 34.36,
-              "change": 0.27,
-              "changeRate": 0.78,
-              "mktCap": 67662842671320,
-              "mktCapUsd": 51027784820
+              "price": 34.25,
+              "change": 0.16,
+              "changeRate": 0.45,
+              "mktCap": 67446195525774,
+              "mktCapUsd": 50864400849
             }
           ],
-          "mktCapUsd": 2177832313566
+          "mktCapUsd": 2171023243144
         },
         {
           "id": "us-ev",
           "name": "전기차·모빌리티",
-          "change": 0.96,
-          "mktCap": 2037358531852410,
+          "change": 0.73,
+          "mktCap": 2032755051536898,
           "stage": "상승",
           "stocks": [
             {
               "code": "TSLA",
               "name": "테슬라",
-              "price": 349.93,
-              "change": 2.06,
-              "changeRate": 0.59,
-              "mktCap": 1834087626453888,
-              "mktCapUsd": 1383173172288
+              "price": 349.32,
+              "change": 1.45,
+              "changeRate": 0.42,
+              "mktCap": 1830910839954222,
+              "mktCapUsd": 1380777405697
             },
             {
               "code": "GM",
               "name": "제너럴 모터스 컴퍼니",
-              "price": 84.74,
-              "change": 3.01,
-              "changeRate": 3.68,
-              "mktCap": 94785633367230,
-              "mktCapUsd": 71482378105
+              "price": 84.03,
+              "change": 2.3,
+              "changeRate": 2.81,
+              "mktCap": 93991465327890,
+              "mktCapUsd": 70883458015
             },
             {
               "code": "F",
               "name": "포드 모터",
-              "price": 11.78,
-              "change": 0.37,
-              "changeRate": 3.24,
-              "mktCap": 62375174919174,
-              "mktCapUsd": 47040101749
+              "price": 11.68,
+              "change": 0.27,
+              "changeRate": 2.32,
+              "mktCap": 61819199252616,
+              "mktCapUsd": 46620813916
             },
             {
               "code": "RIVN",
               "name": "리비안 오토모티브",
               "price": 11.8,
               "change": 0.79,
-              "changeRate": 7.13,
-              "mktCap": 22894067019798,
-              "mktCapUsd": 17265510573
+              "changeRate": 7.17,
+              "mktCap": 22902801509094,
+              "mktCapUsd": 17272097669
             },
             {
               "code": "LI",
               "name": "리 오토 ADR",
-              "price": 11.47,
-              "change": 0.82,
-              "changeRate": 7.65,
-              "mktCap": 13044051460206,
-              "mktCapUsd": 9837142881
+              "price": 11.46,
+              "change": 0.81,
+              "changeRate": 7.56,
+              "mktCap": 13032674179980,
+              "mktCapUsd": 9828562730
             },
             {
               "code": "NIO",
               "name": "니오 ADR",
-              "price": 2.64,
-              "change": 0.16,
-              "changeRate": 6.45,
-              "mktCap": 8671872405534,
-              "mktCapUsd": 6539873609
+              "price": 2.62,
+              "change": 0.14,
+              "changeRate": 5.58,
+              "mktCap": 8600592242580,
+              "mktCapUsd": 6486117830
             },
             {
               "code": "LCID",
               "name": "루시드 그룹",
-              "price": 2.86,
+              "price": 2.85,
               "change": -0.12,
-              "changeRate": -3.87,
-              "mktCap": 1500106226580,
-              "mktCapUsd": 1131301830
+              "changeRate": -4.04,
+              "mktCap": 1497479070516,
+              "mktCapUsd": 1129320566
             }
           ],
-          "mktCapUsd": 1536469481035
+          "mktCapUsd": 1532997776423
         },
         {
           "id": "us-energy",
           "name": "에너지",
-          "change": -4.89,
-          "mktCap": 1857072742474716,
+          "change": -5.0,
+          "mktCap": 1854864686908740,
           "stage": "하락",
           "stocks": [
             {
               "code": "XOM",
               "name": "엑슨모빌 홀딩스",
-              "price": 153.1,
-              "change": -7.91,
-              "changeRate": -4.91,
-              "mktCap": 828125395889376,
-              "mktCapUsd": 624528956176
+              "price": 153.09,
+              "change": -7.92,
+              "changeRate": -4.92,
+              "mktCap": 828071305400352,
+              "mktCapUsd": 624488163952
             },
             {
               "code": "CVX",
               "name": "셰브론",
-              "price": 199.39,
-              "change": -10.69,
-              "changeRate": -5.09,
-              "mktCap": 519640080142872,
-              "mktCapUsd": 391885429972
+              "price": 199.13,
+              "change": -10.95,
+              "changeRate": -5.21,
+              "mktCap": 518962481361558,
+              "mktCapUsd": 391374420333
             },
             {
               "code": "COP",
               "name": "코노코필립스",
-              "price": 129.31,
-              "change": -5.89,
-              "changeRate": -4.36,
-              "mktCap": 202729151489046,
-              "mktCapUsd": 152887746221
+              "price": 128.74,
+              "change": -6.46,
+              "changeRate": -4.78,
+              "mktCap": 201835519005588,
+              "mktCapUsd": 152213815238
             },
             {
               "code": "MPC",
               "name": "매러선 페트롤리엄",
-              "price": 342.2,
-              "change": -16.04,
-              "changeRate": -4.48,
-              "mktCap": 123548239751430,
-              "mktCapUsd": 93173634805
+              "price": 342.9,
+              "change": -15.33,
+              "changeRate": -4.28,
+              "mktCap": 123802777394712,
+              "mktCapUsd": 93365593812
             },
             {
               "code": "EOG",
               "name": "EOG 리소시스",
-              "price": 139.78,
-              "change": -8.15,
-              "changeRate": -5.51,
-              "mktCap": 96100159125906,
-              "mktCapUsd": 72473724831
+              "price": 139.16,
+              "change": -8.77,
+              "changeRate": -5.93,
+              "mktCap": 95673902875512,
+              "mktCapUsd": 72152264612
             },
             {
               "code": "SLB",
               "name": "SLB",
-              "price": 44.42,
-              "change": -2.17,
-              "changeRate": -4.65,
-              "mktCap": 86929716076086,
-              "mktCapUsd": 65557855261
+              "price": 44.21,
+              "change": -2.38,
+              "changeRate": -5.1,
+              "mktCap": 86518700871018,
+              "mktCapUsd": 65247889043
             }
           ],
-          "mktCapUsd": 1400507347266
+          "mktCapUsd": 1398842146990
         },
         {
           "id": "us-industrial",
           "name": "산업·방산",
-          "change": 1.19,
-          "mktCap": 1616757647475048,
-          "stage": "주도",
+          "change": 0.87,
+          "mktCap": 1611735379297836,
+          "stage": "상승",
           "stocks": [
             {
               "code": "GE",
               "name": "GE 에어로스페이스",
-              "price": 345.97,
-              "change": 10.97,
-              "changeRate": 3.27,
-              "mktCap": 474049770084774,
-              "mktCapUsd": 357503597349
+              "price": 344.5,
+              "change": 9.5,
+              "changeRate": 2.84,
+              "mktCap": 472042390976910,
+              "mktCapUsd": 355989736785
             },
             {
               "code": "RTX",
               "name": "RTX",
-              "price": 206.35,
-              "change": 1.63,
-              "changeRate": 0.8,
-              "mktCap": 369234057688080,
-              "mktCapUsd": 278457057080
+              "price": 205.65,
+              "change": 0.93,
+              "changeRate": 0.45,
+              "mktCap": 367972560179718,
+              "mktCapUsd": 277505701493
             },
             {
               "code": "CAT",
               "name": "캐터필러",
-              "price": 531.79,
-              "change": 1.59,
-              "changeRate": 0.3,
-              "mktCap": 322671663922530,
-              "mktCapUsd": 243342129655
+              "price": 530.54,
+              "change": 0.34,
+              "changeRate": 0.06,
+              "mktCap": 321915689336124,
+              "mktCapUsd": 242772013074
             },
             {
               "code": "LMT",
               "name": "록히드 마틴",
-              "price": 610.75,
-              "change": -7.6,
-              "changeRate": -1.23,
-              "mktCap": 187080147224880,
-              "mktCapUsd": 141086083880
+              "price": 609.63,
+              "change": -8.73,
+              "changeRate": -1.41,
+              "mktCap": 186735546053160,
+              "mktCapUsd": 140826203660
             },
             {
               "code": "BA",
               "name": "보잉",
-              "price": 159.33,
-              "change": 1.29,
-              "changeRate": 0.81,
-              "mktCap": 167417947739640,
-              "mktCapUsd": 126257879140
+              "price": 158.93,
+              "change": 0.89,
+              "changeRate": 0.56,
+              "mktCap": 166996581504090,
+              "mktCapUsd": 125940106715
             },
             {
               "code": "HON",
               "name": "허니웰 인터내셔널",
-              "price": 228.85,
-              "change": 1.69,
-              "changeRate": 0.74,
-              "mktCap": 96304060815144,
-              "mktCapUsd": 72627496844
+              "price": 228.3,
+              "change": 1.14,
+              "changeRate": 0.5,
+              "mktCap": 96072611247834,
+              "mktCapUsd": 72452949659
             }
           ],
-          "mktCapUsd": 1219274243948
+          "mktCapUsd": 1215486711386
         },
         {
           "id": "us-media",
           "name": "통신·미디어",
-          "change": 0.87,
-          "mktCap": 1258021621175280,
+          "change": 0.92,
+          "mktCap": 1258636869606714,
           "stage": "상승",
           "stocks": [
             {
               "code": "NFLX",
               "name": "넷플릭스",
-              "price": 61.38,
-              "change": 1.39,
-              "changeRate": 2.31,
-              "mktCap": 334186147545822,
-              "mktCapUsd": 252025752297
+              "price": 61.81,
+              "change": 1.82,
+              "changeRate": 3.03,
+              "mktCap": 336537293427972,
+              "mktCapUsd": 253798863822
             },
             {
               "code": "DIS",
               "name": "월트 디즈니",
-              "price": 132.2,
-              "change": -0.21,
-              "changeRate": -0.16,
-              "mktCap": 299412818317860,
-              "mktCapUsd": 225801522110
+              "price": 131.96,
+              "change": -0.45,
+              "changeRate": -0.34,
+              "mktCap": 298869254955414,
+              "mktCapUsd": 225391594989
             },
             {
               "code": "VZ",
               "name": "버라이존",
-              "price": 48.19,
-              "change": 0.18,
-              "changeRate": 0.36,
-              "mktCap": 264812106307320,
-              "mktCapUsd": 199707470820
+              "price": 48.1,
+              "change": 0.09,
+              "changeRate": 0.18,
+              "mktCap": 264317489942220,
+              "mktCapUsd": 199334456970
             },
             {
               "code": "T",
@@ -1358,87 +1358,87 @@
             {
               "code": "CMCSA",
               "name": "컴캐스트",
-              "price": 26.67,
-              "change": 0.39,
-              "changeRate": 1.48,
-              "mktCap": 125579279453004,
-              "mktCapUsd": 94705338954
+              "price": 26.52,
+              "change": 0.24,
+              "changeRate": 0.89,
+              "mktCap": 124849441122198,
+              "mktCapUsd": 94154932973
             },
             {
               "code": "FOXA",
               "name": "폭스 Class A",
-              "price": 70.47,
-              "change": -0.33,
-              "changeRate": -0.46,
-              "mktCap": 32333979576132,
-              "mktCapUsd": 24384599982
+              "price": 70.54,
+              "change": -0.26,
+              "changeRate": -0.36,
+              "mktCap": 32366100183768,
+              "mktCapUsd": 24408823668
             }
           ],
-          "mktCapUsd": 948734254280
+          "mktCapUsd": 949198242539
         },
         {
           "id": "us-cloud",
           "name": "클라우드·보안",
-          "change": -1.13,
-          "mktCap": 1128706733033178,
+          "change": -1.2,
+          "mktCap": 1127782889484186,
           "stage": "하락",
           "stocks": [
             {
               "code": "PANW",
               "name": "팔로 알토 네트웍스",
-              "price": 441.71,
-              "change": 2.59,
-              "changeRate": 0.59,
-              "mktCap": 480865824660000,
-              "mktCapUsd": 362643910000
+              "price": 441.62,
+              "change": 2.5,
+              "changeRate": 0.57,
+              "mktCap": 480762403290000,
+              "mktCapUsd": 362565915000
             },
             {
               "code": "CRWD",
               "name": "크라우드 스트라이크 홀딩스",
-              "price": 231.09,
-              "change": -3.48,
-              "changeRate": -1.48,
-              "mktCap": 315800889350388,
-              "mktCapUsd": 238160550038
+              "price": 231.32,
+              "change": -3.25,
+              "changeRate": -1.39,
+              "mktCap": 316115200677588,
+              "mktCapUsd": 238397587238
             },
             {
               "code": "NET",
               "name": "클라우드플레어",
-              "price": 317.77,
-              "change": -13.1,
-              "changeRate": -3.96,
-              "mktCap": 151013242910946,
-              "mktCapUsd": 113886306871
+              "price": 314.82,
+              "change": -16.06,
+              "changeRate": -4.85,
+              "mktCap": 149608943787108,
+              "mktCapUsd": 112827257758
             },
             {
               "code": "DDOG",
               "name": "데이터도그",
-              "price": 166.42,
-              "change": -7.99,
-              "changeRate": -4.58,
-              "mktCap": 79672312649514,
-              "mktCapUsd": 60084700339
+              "price": 166.58,
+              "change": -7.83,
+              "changeRate": -4.49,
+              "mktCap": 79748911435596,
+              "mktCapUsd": 60142467146
             },
             {
               "code": "ZS",
               "name": "지스케일러",
-              "price": 257.48,
-              "change": -4.85,
-              "changeRate": -1.85,
-              "mktCap": 56037271123938,
-              "mktCapUsd": 42260385463
+              "price": 258.13,
+              "change": -4.2,
+              "changeRate": -1.6,
+              "mktCap": 56178037227312,
+              "mktCapUsd": 42366543912
             },
             {
               "code": "OKTA",
               "name": "옥타",
-              "price": 195.33,
-              "change": -0.95,
-              "changeRate": -0.48,
-              "mktCap": 45317192338392,
-              "mktCapUsd": 34175861492
+              "price": 195.56,
+              "change": -0.73,
+              "changeRate": -0.37,
+              "mktCap": 45369393066582,
+              "mktCapUsd": 34215228557
             }
           ],
-          "mktCapUsd": 851211714203
+          "mktCapUsd": 850514999611
         }
       ],
       "timezone": "America/New_York",
