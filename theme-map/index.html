@@ -76,8 +76,8 @@
     border: 1px solid var(--line);
     color: var(--ink-soft);
   }
-  .chip.status-open { background: var(--red); border-color: var(--red); color: #fff; }
-  .chip.status-close { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .chip.status-open { background: #15803D; border-color: #15803D; color: #fff; }
+  .chip.status-close { background: #6B7280; border-color: #6B7280; color: #fff; }
   .meta-line {
     margin: 8px 0 0;
     font-size: 15px;
@@ -184,6 +184,8 @@
     color: var(--ink-faint);
     margin-left: 6px;
   }
+  .compare-card h3 .m-status.is-open { color: #15803D; }
+  .compare-card h3 .m-status.is-close { color: #6B7280; }
   .compare-row {
     display: flex;
     align-items: center;
@@ -485,8 +487,8 @@
   </main>
 
   <footer class="app-footer">
-    <p>출처: <span id="sourceName">네이버 금융</span> · 데이터는 장 마감 후 종가 기준 또는 장중 실시간 스냅샷입니다. 미장 가격은 달러 기준이며, 미장 시가총액은 원화 환산값으로 계산합니다. 투자 권유가 아니며, 표시되는 시세는 참고용입니다.</p>
-    <p>테마 구성과 종목은 고정 목록이며, 시세는 GitHub Action이 평일 30분마다 갱신합니다. 국장에서는 더존비즈온(012510, 2026년 2월 상장폐지)과 HD현대미포(010620, 합병으로 거래정지)를 제외했고, 미장에서는 ORCL·WBD·SNOW가 네이버 금융에서 시세를 제공하지 않아 ADBE·FOXA·OKTA로 대체했습니다.</p>
+    <p>데이터는 장 마감 후 종가 기준 또는 장중 실시간 스냅샷입니다. 미장 가격은 달러 기준이며, 미장 시가총액은 원화 환산값으로 계산합니다. 투자 권유가 아니며, 표시되는 시세는 참고용입니다.</p>
+    <p>테마 구성과 종목은 고정 목록이며, 시세는 GitHub Action이 평일 30분마다 갱신합니다. 국장에서는 더존비즈온(012510, 2026년 2월 상장폐지)과 HD현대미포(010620, 합병으로 거래정지)를 제외했고, 미장에서는 ORCL·WBD·SNOW가 시세를 제공하지 않아 ADBE·FOXA·OKTA로 대체했습니다.</p>
   </footer>
 </div>
 
@@ -695,8 +697,7 @@ function renderHeader() {
   }
   document.getElementById("metaLine").textContent =
     marketLabel(currentMarket) + " 기준: " + (m.asOf || "") + " · 갱신 " + upd +
-    " · 출처: " + (currentData.source || "네이버 금융") + " · 평일 30분마다 갱신";
-  document.getElementById("sourceName").textContent = currentData.source || "네이버 금융";
+    " · 평일 30분마다 갱신";
 
   var up = 0, down = 0, totalCap = 0, totalStocks = 0, totalCapUsd = 0;
   m.themes.forEach(function (t) {
@@ -754,7 +755,7 @@ function renderCompare() {
     var h3 = document.createElement("h3");
     h3.textContent = marketLabel(mk);
     var st = document.createElement("span");
-    st.className = "m-status";
+    st.className = "m-status " + (m.marketStatus === "OPEN" ? "is-open" : "is-close");
     st.textContent = (m.marketStatus === "OPEN" ? "장중" : "장 마감") + " · " + (m.asOf || "");
     h3.appendChild(st);
     card.appendChild(h3);
